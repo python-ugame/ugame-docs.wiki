@@ -1,4 +1,5 @@
-Welcome to the µGame wiki!
+# Welcome to the µGame wiki!
+
 
 There isn't much here yet, but you can change that!
 
